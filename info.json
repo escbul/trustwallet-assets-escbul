@@ -1,0 +1,10 @@
+{
+  "name": "Orbit Dollar",
+  "symbol": "ODT",
+  "type": "TRC20",
+  "decimals": 18,
+  "description": "Orbit Dollar (ODT) is a TRC20 stable-style token on the TRON blockchain.",
+  "website": "https://orbitdollar.org",
+  "explorer": "https://tronscan.org/#/token/TA4hkHx4riMsc8mxjWscAT5KkJ7nkNMAM3",
+  "status": "active",
+  "id": "TA4hkHx4riMsc8mxjWscAT5KkJ7nkNMAM3"
